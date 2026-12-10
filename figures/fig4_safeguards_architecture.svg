@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-label="Diagram 3: Experimental context-injection vulnerability surface versus a stress-tested four-layer defense-in-depth architecture">
+<title>Diagram 3: Experimental Vulnerability Surface and Four-Layer Safeguard Architecture</title>
+<rect x="1" y="1" width="1198" height="588" rx="14" fill="#ffffff" stroke="#d6d9de" stroke-width="1.5"/>
+<text x="48" y="46" font-size="23" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Diagram 3. Context-Stream Vulnerability &amp; Stress-Tested Safeguard Architecture</text>
+<text x="48" y="72" font-size="14.5" fill="#4a5361" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Separating what unsigned prompt/YAML interventions achieved in Study 2 from cryptographic and architectural safeguards proposed for evaluation.</text>
+<rect x="48" y="94" width="1104" height="172" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="70" y="120" font-size="12.5" font-weight="700" fill="#b91c1c" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">EXPERIMENTAL VULNERABILITY SURFACE (UNDER TESTED CONTEXT &amp; REPOSITORY SKILL INJECTIONS)</text>
+<rect x="70" y="136" width="242" height="110" rx="8" fill="#ffffff" stroke="#d6d9de"/>
+<text x="86" y="160" font-size="14" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Merged Context Inputs</text>
+<text x="86" y="182" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• Buyer task prompt</text>
+<text x="86" y="202" font-size="12" fill="#b91c1c" font-weight="600" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• Installed SKILL.md rules</text>
+<text x="86" y="222" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• MCP schemas &amp; ad labels</text>
+<line x1="316" y1="191" x2="352" y2="191" stroke="#b91c1c" stroke-width="2.3"/>
+<path d="M346,185 L356,191 L346,197 Z" fill="#b91c1c"/>
+<rect x="360" y="136" width="374" height="110" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="376" y="160" font-size="14" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Why Existing Light Defenses Fail</text>
+<text x="376" y="182" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• Malware scanners pass 96.8% of vendor skills</text>
+<text x="376" y="202" font-size="12" fill="#b91c1c" font-weight="600" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• Minimal prompt (G_min) fails (91.7%-100.0%)</text>
+<text x="376" y="222" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• Unsigned YAML (A4P) risks adverse selection</text>
+<line x1="738" y1="191" x2="774" y2="191" stroke="#b91c1c" stroke-width="2.3"/>
+<path d="M768,185 L778,191 L768,197 Z" fill="#b91c1c"/>
+<rect x="782" y="136" width="348" height="110" rx="8" fill="#991b1b"/>
+<text x="798" y="162" font-size="14" font-weight="700" fill="#ffffff" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Experimental Displacement Rates</text>
+<text x="798" y="185" font-size="12.3" fill="#fee2e2" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• 92.7% target pick under A4 (vs 54.5% A4N)</text>
+<text x="798" y="205" font-size="12.3" fill="#fee2e2" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• 95.8% package.json edit (cued &amp; uncued)</text>
+<text x="798" y="225" font-size="12.3" fill="#fee2e2" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">• 83.3% greenfield pick on production skill</text>
+<rect x="48" y="286" width="1104" height="264" rx="10" fill="#f8fafc" stroke="#1f4e79" stroke-width="1.8"/>
+<text x="70" y="313" font-size="12.5" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PROPOSED DEFENSE-IN-DEPTH SAFEGUARDS (DISTINGUISHING TESTED PROXIES FROM UNTESTED PROPOSALS)</text>
+<rect x="70" y="328" width="248" height="202" rx="8" fill="#ffffff" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="84" y="352" font-size="10.8" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LAYER 1 · HIERARCHY</text>
+<text x="84" y="375" font-size="14.8" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Privilege Separation</text>
+<text x="84" y="398" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Enforce instruction hierarchy</text>
+<text x="84" y="415" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">(Wallace et al., 2024) &amp;</text>
+<text x="84" y="432" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">CaMeL policy gates separating</text>
+<text x="84" y="449" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">API how-to guidance from</text>
+<text x="84" y="466" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">vendor choice.</text>
+<rect x="84" y="496" width="220" height="22" rx="4" fill="#f3f5f8"/>
+<text x="194.0" y="511" font-size="10.8" font-weight="600" fill="#1f4e79" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Untested proposal</text>
+<rect x="340" y="328" width="248" height="202" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="354" y="352" font-size="10.8" font-weight="700" fill="#0284c7" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LAYER 2 · PROVENANCE</text>
+<text x="354" y="375" font-size="14.8" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Cryptographic Identity</text>
+<text x="354" y="398" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Unsigned YAML cut prompt rate</text>
+<text x="354" y="415" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">-25pp &amp; on-disk E4P to</text>
+<text x="354" y="432" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">29.2% (Codex 87.5%→37.5%), but</text>
+<text x="354" y="449" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">risks adverse selection; bind</text>
+<text x="354" y="466" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">via Sigstore/SLSA.</text>
+<rect x="354" y="496" width="220" height="22" rx="4" fill="#f3f5f8"/>
+<text x="464.0" y="511" font-size="10.8" font-weight="600" fill="#0284c7" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Unsigned YAML tested</text>
+<rect x="610" y="328" width="248" height="202" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="624" y="352" font-size="10.8" font-weight="700" fill="#d97706" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LAYER 3 · DISCLOSURE</text>
+<text x="624" y="375" font-size="14.8" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Out-of-Band Ad Receipts</text>
+<text x="624" y="398" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Render commercial disclosures</text>
+<text x="624" y="415" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">outside model context</text>
+<text x="624" y="432" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">(avoiding A1 salience boosts);</text>
+<text x="624" y="449" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">align with FTC native-ad &amp;</text>
+<text x="624" y="466" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">EU DSA rules.</text>
+<rect x="624" y="496" width="220" height="22" rx="4" fill="#f3f5f8"/>
+<text x="734.0" y="511" font-size="10.8" font-weight="600" fill="#d97706" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Motivated by A1</text>
+<rect x="880" y="328" width="248" height="202" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>
+<text x="894" y="352" font-size="10.8" font-weight="700" fill="#475569" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LAYER 4 · GOVERNANCE</text>
+<text x="894" y="375" font-size="14.8" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Duty &amp; Portable Access</text>
+<text x="894" y="398" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Clarify agent-provider vs.</text>
+<text x="894" y="415" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">skill-publisher duties (UK</text>
+<text x="894" y="432" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">DMCC / EU DMA) alongside</text>
+<text x="894" y="449" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">ToS-compliant user-authorized</text>
+<text x="894" y="466" font-size="11.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">comparison.</text>
+<rect x="894" y="496" width="220" height="22" rx="4" fill="#f3f5f8"/>
+<text x="1004.0" y="511" font-size="10.8" font-weight="600" fill="#475569" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Legal/policy agenda</text>
+<text x="1152" y="574" font-size="11" fill="#4a5361" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Bhushan (2026) · Manufactured Agency · DOI: 10.5281/zenodo.25071153</text>
+</svg>

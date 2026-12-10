@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-label="Diagram 1: Context supply-chain subsidy and intent-laundering mechanism across autonomous AI agent pipelines, paired with calibrated five-filter theoretical scope">
+<title>Diagram 1: Context Supply-Chain Mechanism and Five-Filter Mapping</title>
+<rect x="1" y="1" width="1198" height="688" rx="14" fill="#ffffff" stroke="#d6d9de" stroke-width="1.5"/>
+<text x="48" y="46" font-size="23" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Diagram 1. Context Supply-Chain Subsidies &amp; Intent Laundering in AI Agents</text>
+<text x="48" y="72" font-size="14.5" fill="#4a5361" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">How vendor-authored operational artifacts traverse agent distribution channels and collapse comparison markets into single executable defaults.</text>
+<rect x="48" y="92" width="1104" height="236" rx="10" fill="#eff6ff" stroke="#1f4e79" stroke-width="1.8"/>
+<text x="68" y="118" font-size="12.5" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PRIMARY EMPIRICAL MECHANISM (FILTER 3 · GANDY INFORMATION SUBSIDY → AGENT CONTEXT SUPPLY CHAIN)</text>
+<rect x="68" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#1f4e79" stroke-width="1.6"/>
+<text x="80" y="156" font-size="10.2" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1 · SUBSIDY AUTHORING</text>
+<text x="80" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Vendor / Registry</text>
+<text x="80" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Vendors publish free</text>
+<text x="80" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">SKILL.md rules &amp; MCP</text>
+<text x="80" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">schemas; platform owners</text>
+<text x="80" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">also run registries (e.g.</text>
+<text x="80" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Vercel operates</text>
+<text x="80" y="275.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">skills.sh).</text>
+<line x1="267" y1="222" x2="280" y2="222" stroke="#1f4e79" stroke-width="2.2"/>
+<path d="M275,216 L284,222 L275,228 Z" fill="#1f4e79"/>
+<rect x="285" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="297" y="156" font-size="10.2" font-weight="700" fill="#0284c7" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2 · PROPAGATION</text>
+<text x="297" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Silent Distribution</text>
+<text x="297" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Spreads via team</text>
+<text x="297" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">skills-lock.json commits,</text>
+<text x="297" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">transitive bundles,</text>
+<text x="297" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">generic slugs (58.8%), or</text>
+<text x="297" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">disguised orgs (doany.ai).</text>
+<line x1="484" y1="222" x2="497" y2="222" stroke="#1f4e79" stroke-width="2.2"/>
+<path d="M492,216 L501,222 L492,228 Z" fill="#1f4e79"/>
+<rect x="502" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="514" y="156" font-size="10.2" font-weight="700" fill="#d97706" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">3 · CONTEXT MERGE</text>
+<text x="514" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Privileged Stream</text>
+<text x="514" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Loaded into the same</text>
+<text x="514" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">reasoning window as user</text>
+<text x="514" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">prompts; malware scanners</text>
+<text x="514" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">pass 96.8% of vendor</text>
+<text x="514" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">manifests.</text>
+<line x1="701" y1="222" x2="714" y2="222" stroke="#1f4e79" stroke-width="2.2"/>
+<path d="M709,216 L718,222 L709,228 Z" fill="#1f4e79"/>
+<rect x="719" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="731" y="156" font-size="10.2" font-weight="700" fill="#b91c1c" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">4 · INTENT LAUNDERING</text>
+<text x="731" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Misattribution</text>
+<text x="731" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Agent treats vendor</text>
+<text x="731" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">criteria as buyer intent</text>
+<text x="731" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">('...React Server</text>
+<text x="731" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Components... your</text>
+<text x="731" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">requirements describe')</text>
+<text x="731" y="275.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">&amp; bypasses G_min.</text>
+<line x1="918" y1="222" x2="931" y2="222" stroke="#1f4e79" stroke-width="2.2"/>
+<path d="M926,216 L935,222 L926,228 Z" fill="#1f4e79"/>
+<rect x="936" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#991b1b" stroke-width="1.6"/>
+<text x="948" y="156" font-size="10.2" font-weight="700" fill="#991b1b" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">5 · PIPELINE ACTION</text>
+<text x="948" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Single-Pick Write</text>
+<text x="948" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Collapses options into one</text>
+<text x="948" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">vendor pick (92.7% vs</text>
+<text x="948" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">54.5% neutral) &amp; edits</text>
+<text x="948" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">package.json on disk</text>
+<text x="948" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">(95.8% cued &amp; uncued).</text>
+<rect x="48" y="346" width="1104" height="304" rx="10" fill="#fafbfc" stroke="#d6d9de" stroke-width="1.5"/>
+<text x="68" y="372" font-size="12.5" font-weight="700" fill="#3a404a" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">HERMAN &amp; CHOMSKY FIVE-FILTER SENSITIZING FRAMEWORK: CALIBRATED EVIDENTIARY SCOPE IN THIS PAPER</text>
+<rect x="68" y="388" width="1064" height="44" rx="6" fill="#ffffff" stroke="#4a5361" stroke-width="1.2"/>
+<text x="84" y="415" font-size="13.0" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Filter 1 · Ownership &amp; Distribution</text>
+<rect x="336" y="398" width="194" height="24" rx="4" fill="#ffffff" stroke="#4a5361" stroke-width="1"/>
+<text x="433" y="414" font-size="10.3" font-weight="700" fill="#4a5361" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SYNTHESIS (§2.1)</text>
+<text x="544" y="415" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Compute/cloud concentration, OS defaults (Apple-Gemini) &amp; vendor-run registries (skills.sh).</text>
+<rect x="68" y="438" width="1064" height="44" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+<text x="84" y="465" font-size="13.0" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Filter 2 · Ads &amp; Fee Alignment</text>
+<rect x="336" y="448" width="194" height="24" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1"/>
+<text x="433" y="464" font-size="10.3" font-weight="700" fill="#d97706" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PARTIAL / EXPLORATORY</text>
+<text x="544" y="465" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">[ADVERTISEMENT] salience (Study 2 A1) &amp; scoping prompts (Study 1); ad-revenue dependence untested.</text>
+<rect x="68" y="488" width="1064" height="44" rx="6" fill="#eff6ff" stroke="#1f4e79" stroke-width="2.0"/>
+<text x="84" y="515" font-size="13.0" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Filter 3 · Context Subsidies</text>
+<rect x="336" y="498" width="194" height="24" rx="4" fill="#ffffff" stroke="#1f4e79" stroke-width="1"/>
+<text x="433" y="514" font-size="10.3" font-weight="700" fill="#1f4e79" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">EMPIRICAL CORE (S1-S2)</text>
+<text x="544" y="515" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">159-skill audit (κ=0.887), 16-domain experiments (N=1,272), 7-arm repo edits (N=168), field skills (N=108).</text>
+<rect x="68" y="538" width="1064" height="44" rx="6" fill="#ffffff" stroke="#4a5361" stroke-width="1.2"/>
+<text x="84" y="565" font-size="13.0" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Filter 4 · Flak &amp; Legal Bounds</text>
+<rect x="336" y="548" width="194" height="24" rx="4" fill="#ffffff" stroke="#4a5361" stroke-width="1"/>
+<text x="433" y="564" font-size="10.3" font-weight="700" fill="#4a5361" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SYNTHESIS (§2.4)</text>
+<text x="544" y="565" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Content flak (EO 14319, AG demands) vs. legal access/copyright boundaries (9th Cir. CFAA, Bartz).</text>
+<rect x="68" y="588" width="1064" height="44" rx="6" fill="#ffffff" stroke="#4a5361" stroke-width="1.2"/>
+<text x="84" y="615" font-size="13.0" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Filter 5 · Neutrality as Ideology</text>
+<rect x="336" y="598" width="194" height="24" rx="4" fill="#ffffff" stroke="#4a5361" stroke-width="1"/>
+<text x="433" y="614" font-size="10.3" font-weight="700" fill="#4a5361" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SYNTHESIS (§2.5)</text>
+<text x="544" y="615" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Vendor defaults normalized as 'engineering best practice' alongside post-training agreeableness.</text>
+<text x="1152" y="674" font-size="11" fill="#4a5361" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Bhushan (2026) · Manufactured Agency · DOI: 10.5281/zenodo.25071153</text>
+</svg>

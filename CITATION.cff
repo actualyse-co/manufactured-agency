@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this working paper or replication dataset, please cite the preferred working paper below. Data and documentation are licensed CC-BY-4.0 (see LICENSE-DATA); analysis and harness scripts are licensed MIT (see LICENSE-CODE)."
+title: "Manufactured Agency: Replication Dataset and Analysis Bundle"
+type: dataset
+authors:
+  - family-names: Bhushan
+    given-names: Galav
+    affiliation: "Independent Researcher; Actualyse Co. Ltd., London, United Kingdom"
+    website: "https://galavbhushan.com/"
+    orcid: "https://orcid.org/0009-0009-9350-4972"
+date-released: "2026-12-10"
+version: "1.0.0"
+doi: "10.5281/zenodo.25071153"
+url: "https://galavbhushan.com/papers/manufactured-agency/"
+repository-code: "https://github.com/actualyse-co/manufactured-agency"
+keywords:
+  - Propaganda Model
+  - Manufacturing Consent
+  - Manufactured Agency
+  - Autonomous AI Agents
+  - Model Context Protocol
+  - Agent Skills
+  - Context Supply-Chain Subsidy
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: report
+  title: "Manufactured Agency: Extending Herman and Chomsky's Propaganda Model to Autonomous AI Agents"
+  authors:
+    - family-names: Bhushan
+      given-names: Galav
+      affiliation: "Independent Researcher; Actualyse Co. Ltd., London, United Kingdom"
+      orcid: "https://orcid.org/0009-0009-9350-4972"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25071153"
+  url: "https://galavbhushan.com/papers/manufactured-agency/"
+  institution:
+    name: "Independent Working Paper"
+    city: "London"
+    country: "GB"

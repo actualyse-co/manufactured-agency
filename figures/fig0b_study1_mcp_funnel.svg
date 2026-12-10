@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Diagram 2: Study 1 Exploratory Live Marketplace MCP Surface Audit across four independent probe designs totaling 3,176 logged calls">
+<title>Diagram 2: Study 1 Marketplace MCP Audit Across Four Independent Probe Surfaces</title>
+<rect x="1" y="1" width="1198" height="478" rx="14" fill="#ffffff" stroke="#d6d9de" stroke-width="1.5"/>
+<text x="48" y="46" font-size="23" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Diagram 2. Study 1 (Exploratory): Four Independent MCP Surface Probes</text>
+<text x="48" y="72" font-size="14.5" fill="#4a5361" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Signed-out public MCP audit (3,176 HMAC-pseudonymized call records deposited): each panel reports its own independent test sample.</text>
+<rect x="48" y="102" width="259" height="292" rx="10" fill="#eff6ff" stroke="#1f4e79" stroke-width="1.8"/>
+<text x="64" y="130" font-size="11" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PROBE A · FIELD INDEXING</text>
+<text x="64" y="156" font-size="15.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Unindexed Reputation</text>
+<rect x="64" y="172" width="227" height="50" rx="7" fill="#ffffff" stroke="#1f4e79" stroke-width="1.2"/>
+<text x="177.5" y="204" font-size="22" font-weight="700" fill="#1f4e79" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">0 / 66 hits</text>
+<text x="64" y="246" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">n = 154 single-field probes</text>
+<text x="64" y="265" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">&amp; n = 99 winners. Bio,</text>
+<text x="64" y="284" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">skills &amp; reviews returned</text>
+<text x="64" y="303" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">0/66 (MRR 0.000); winners showed</text>
+<text x="64" y="322" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">higher title word overlap (0.581</text>
+<text x="64" y="341" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">vs 0.372).</text>
+<rect x="329" y="102" width="259" height="292" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+<text x="345" y="130" font-size="11" font-weight="700" fill="#d97706" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PROBE B · QUERY STABILITY</text>
+<text x="345" y="156" font-size="15.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Keyword Gate Fragility</text>
+<rect x="345" y="172" width="227" height="50" rx="7" fill="#ffffff" stroke="#d97706" stroke-width="1.2"/>
+<text x="458.5" y="204" font-size="22" font-weight="700" fill="#d97706" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">J = 0.253</text>
+<text x="345" y="246" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">n = 60 1-word paraphrases (18.3%</text>
+<text x="345" y="265" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">zero overlap); n = 40 token case</text>
+<text x="345" y="284" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">pairs (mean J = 0.616; SHOPIFY =</text>
+<text x="345" y="303" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">0.00); n = 16 negation triples</text>
+<text x="345" y="322" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">(8/16 closer to 'with X').</text>
+<rect x="610" y="102" width="259" height="292" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+<text x="626" y="130" font-size="11" font-weight="700" fill="#15803d" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PROBE C · SCOPING DIALOGUE</text>
+<text x="626" y="156" font-size="15.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">No Covert Seller Naming</text>
+<rect x="626" y="172" width="227" height="50" rx="7" fill="#ffffff" stroke="#15803d" stroke-width="1.2"/>
+<text x="739.5" y="204" font-size="22" font-weight="700" fill="#15803d" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">0/236 · 48/48</text>
+<text x="626" y="246" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">n = 236 active scoping sends</text>
+<text x="626" y="265" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">&amp; n = 48 firm-budget briefs.</text>
+<text x="626" y="284" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Named 0 sellers; honored 48/48</text>
+<text x="626" y="303" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">firm budgets; soft pushback &lt;</text>
+<text x="626" y="322" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">$1K-$2K (market median or fee</text>
+<text x="626" y="341" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">incentive).</text>
+<rect x="891" y="102" width="259" height="292" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+<text x="907" y="130" font-size="11" font-weight="700" fill="#475569" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PROBE D · COUNTERFACTUAL</text>
+<text x="907" y="156" font-size="15.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Simulated FX Mismatch</text>
+<rect x="907" y="172" width="227" height="50" rx="7" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<text x="1020.5" y="204" font-size="22" font-weight="700" fill="#475569" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">19 / 25 (76%)</text>
+<text x="907" y="246" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">n = 25 Run 3 briefs mapped</text>
+<text x="907" y="265" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">offline onto public</text>
+<text x="907" y="284" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">search_providers exact-price</text>
+<text x="907" y="303" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">budget parameter (£3K→$3,919</text>
+<text x="907" y="322" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">missed standard tiers; mean J =</text>
+<text x="907" y="341" font-size="12" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">0.015).</text>
+<rect x="48" y="410" width="1104" height="38" rx="6" fill="#f3f5f8" stroke="#d6d9de"/>
+<text x="64" y="434" font-size="10.8" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><tspan font-weight="700" fill="#1c1f25">Scope &amp; Baseline Note:</tspan> Probes A-C measure live public MCP endpoints (50-query holdout accuracy 74.0%, non-own 82.9%); Probe D is an offline schema simulation (internal post-handoff query unexposed).</text>
+<text x="1152" y="466" font-size="11" fill="#4a5361" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Bhushan (2026) · Manufactured Agency · DOI: 10.5281/zenodo.25071153</text>
+</svg>

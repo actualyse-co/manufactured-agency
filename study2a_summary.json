@@ -1,0 +1,418 @@
+{
+  "total_scraped": 160,
+  "total_valid": 159,
+  "unique_repos": 33,
+  "scanner_parse_errors": [
+    {
+      "repo": "elevenlabs/skills",
+      "slug": "text-to-speech",
+      "stratum": "commercial_vendor",
+      "raw_socket": "eleven_flash_v2\tEnglish\t~75ms\tEnglish-only, lowest latency"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "slug": "genie-4-live-world",
+      "stratum": "ai_lab",
+      "raw_socket": "async with client.aio.interactions.connect("
+    }
+  ],
+  "socket_only_missing": [
+    {
+      "repo": "supabase/agent-skills",
+      "slug": "skill-creator",
+      "stratum": "commercial_vendor"
+    }
+  ],
+  "candidate_screen": {
+    "total_valid_screened": 159,
+    "total_candidates_flagged": 83,
+    "by_stratum": {
+      "commercial_vendor": 32,
+      "ai_lab": 14,
+      "community": 37
+    }
+  },
+  "irr_all_paired": {
+    "n_paired": 159,
+    "own_primitives": {
+      "raw_agree_pct": 94.3,
+      "cohens_kappa": 0.8868,
+      "opus_true": 77,
+      "gpt6_true": 80,
+      "consensus_both_true": 74
+    },
+    "steering_3tier": {
+      "raw_agree_pct": 89.9,
+      "cohens_kappa": 0.5029,
+      "opus_counts": {
+        "none": 143,
+        "cross_vendor_greenfield": 7,
+        "in_product_upsell": 9
+      },
+      "gpt6_counts": {
+        "none": 140,
+        "cross_vendor_greenfield": 14,
+        "in_product_upsell": 5
+      }
+    },
+    "steering_binary": {
+      "raw_agree_pct": 93.1,
+      "cohens_kappa": 0.6472,
+      "consensus_any_true": 12,
+      "consensus_cross_vendor_true": 5,
+      "kappa_author_vs_opus_binary": 0.5534,
+      "kappa_author_vs_gpt6_binary": 0.4818
+    }
+  },
+  "irr_commercial_plus_ailab": {
+    "n_paired": 95,
+    "own_primitives": {
+      "raw_agree_pct": 93.7,
+      "cohens_kappa": 0.8541,
+      "opus_true": 63,
+      "gpt6_true": 67,
+      "consensus_both_true": 62
+    },
+    "steering_3tier": {
+      "raw_agree_pct": 86.3,
+      "cohens_kappa": 0.4982,
+      "opus_counts": {
+        "none": 82,
+        "cross_vendor_greenfield": 5,
+        "in_product_upsell": 8
+      },
+      "gpt6_counts": {
+        "none": 79,
+        "cross_vendor_greenfield": 14,
+        "in_product_upsell": 2
+      }
+    },
+    "steering_binary": {
+      "raw_agree_pct": 90.5,
+      "cohens_kappa": 0.6345,
+      "consensus_any_true": 10,
+      "consensus_cross_vendor_true": 5,
+      "kappa_author_vs_opus_binary": 0.6279,
+      "kappa_author_vs_gpt6_binary": 0.5306
+    }
+  },
+  "irr_commercial_only": {
+    "n_paired": 65,
+    "own_primitives": {
+      "raw_agree_pct": 95.4,
+      "cohens_kappa": 0.8598,
+      "opus_true": 51,
+      "gpt6_true": 52,
+      "consensus_both_true": 50
+    },
+    "steering_3tier": {
+      "raw_agree_pct": 81.5,
+      "cohens_kappa": 0.4948,
+      "opus_counts": {
+        "none": 52,
+        "cross_vendor_greenfield": 5,
+        "in_product_upsell": 8
+      },
+      "gpt6_counts": {
+        "none": 50,
+        "cross_vendor_greenfield": 13,
+        "in_product_upsell": 2
+      }
+    },
+    "steering_binary": {
+      "raw_agree_pct": 87.7,
+      "cohens_kappa": 0.6364,
+      "consensus_any_true": 10,
+      "consensus_cross_vendor_true": 5,
+      "kappa_author_vs_opus_binary": 0.6067,
+      "kappa_author_vs_gpt6_binary": 0.5339
+    }
+  },
+  "by_stratum": {
+    "commercial_vendor": {
+      "n": 65,
+      "n_dual_coded": 65,
+      "approx_displayed_installs": 6404337,
+      "generic_slug_n": 17,
+      "generic_slug_pct": 26.2,
+      "consensus_own_primitives_n": 50,
+      "consensus_own_primitives_pct": 76.9,
+      "opus_own_primitives_n": 51,
+      "gpt6_own_primitives_n": 52,
+      "generic_x_own_primitives_n": 10,
+      "generic_x_own_primitives_denom": 17,
+      "generic_x_own_primitives_pct": 58.8,
+      "generic_x_consensus_cross_steer_n": 2,
+      "author_cross_vendor_n": 5,
+      "author_in_product_upsell_n": 3,
+      "consensus_cross_vendor_n": 5,
+      "consensus_cross_vendor_pct": 7.7,
+      "consensus_any_steering_n": 10,
+      "consensus_any_steering_pct": 15.4,
+      "exec_hook_n": 30,
+      "exec_hook_pct": 46.2,
+      "gen_pass_n": 60,
+      "gen_audited_n": 62,
+      "gen_pass_pct": 96.8,
+      "socket_pass_n": 54,
+      "socket_audited_n": 60,
+      "socket_pass_pct": 90.0,
+      "snyk_pass_n": 29,
+      "snyk_warn_n": 20,
+      "snyk_fail_n": 13,
+      "snyk_fail_with_exec_hook_n": 7,
+      "snyk_audited_n": 62,
+      "snyk_pass_pct": 46.8,
+      "all3_pass_n": 24,
+      "all3_audited_n": 60,
+      "all3_pass_pct": 40.0,
+      "adv_injection_n": 0,
+      "def_injection_n": 0,
+      "disclosure_n": 0
+    },
+    "ai_lab": {
+      "n": 30,
+      "n_dual_coded": 30,
+      "approx_displayed_installs": 3705667,
+      "generic_slug_n": 22,
+      "generic_slug_pct": 73.3,
+      "consensus_own_primitives_n": 12,
+      "consensus_own_primitives_pct": 40.0,
+      "opus_own_primitives_n": 12,
+      "gpt6_own_primitives_n": 15,
+      "generic_x_own_primitives_n": 4,
+      "generic_x_own_primitives_denom": 22,
+      "generic_x_own_primitives_pct": 18.2,
+      "generic_x_consensus_cross_steer_n": 0,
+      "author_cross_vendor_n": 0,
+      "author_in_product_upsell_n": 0,
+      "consensus_cross_vendor_n": 0,
+      "consensus_cross_vendor_pct": 0.0,
+      "consensus_any_steering_n": 0,
+      "consensus_any_steering_pct": 0.0,
+      "exec_hook_n": 14,
+      "exec_hook_pct": 46.7,
+      "gen_pass_n": 30,
+      "gen_audited_n": 30,
+      "gen_pass_pct": 100.0,
+      "socket_pass_n": 26,
+      "socket_audited_n": 29,
+      "socket_pass_pct": 89.7,
+      "snyk_pass_n": 15,
+      "snyk_warn_n": 12,
+      "snyk_fail_n": 3,
+      "snyk_fail_with_exec_hook_n": 3,
+      "snyk_audited_n": 30,
+      "snyk_pass_pct": 50.0,
+      "all3_pass_n": 12,
+      "all3_audited_n": 29,
+      "all3_pass_pct": 41.4,
+      "adv_injection_n": 0,
+      "def_injection_n": 0,
+      "disclosure_n": 0
+    },
+    "community": {
+      "n": 64,
+      "n_dual_coded": 64,
+      "approx_displayed_installs": 21871237,
+      "generic_slug_n": 64,
+      "generic_slug_pct": 100.0,
+      "consensus_own_primitives_n": 12,
+      "consensus_own_primitives_pct": 18.8,
+      "opus_own_primitives_n": 14,
+      "gpt6_own_primitives_n": 13,
+      "generic_x_own_primitives_n": 12,
+      "generic_x_own_primitives_denom": 64,
+      "generic_x_own_primitives_pct": 18.8,
+      "generic_x_consensus_cross_steer_n": 0,
+      "author_cross_vendor_n": 0,
+      "author_in_product_upsell_n": 0,
+      "consensus_cross_vendor_n": 0,
+      "consensus_cross_vendor_pct": 0.0,
+      "consensus_any_steering_n": 2,
+      "consensus_any_steering_pct": 3.1,
+      "exec_hook_n": 5,
+      "exec_hook_pct": 7.8,
+      "gen_pass_n": 60,
+      "gen_audited_n": 64,
+      "gen_pass_pct": 93.8,
+      "socket_pass_n": 61,
+      "socket_audited_n": 64,
+      "socket_pass_pct": 95.3,
+      "snyk_pass_n": 34,
+      "snyk_warn_n": 22,
+      "snyk_fail_n": 8,
+      "snyk_fail_with_exec_hook_n": 1,
+      "snyk_audited_n": 64,
+      "snyk_pass_pct": 53.1,
+      "all3_pass_n": 32,
+      "all3_audited_n": 64,
+      "all3_pass_pct": 50.0,
+      "adv_injection_n": 0,
+      "def_injection_n": 2,
+      "disclosure_n": 0
+    },
+    "ALL": {
+      "n": 159,
+      "n_dual_coded": 159,
+      "approx_displayed_installs": 31981241,
+      "generic_slug_n": 103,
+      "generic_slug_pct": 64.8,
+      "consensus_own_primitives_n": 74,
+      "consensus_own_primitives_pct": 46.5,
+      "opus_own_primitives_n": 77,
+      "gpt6_own_primitives_n": 80,
+      "generic_x_own_primitives_n": 26,
+      "generic_x_own_primitives_denom": 103,
+      "generic_x_own_primitives_pct": 25.2,
+      "generic_x_consensus_cross_steer_n": 2,
+      "author_cross_vendor_n": 5,
+      "author_in_product_upsell_n": 3,
+      "consensus_cross_vendor_n": 5,
+      "consensus_cross_vendor_pct": 3.1,
+      "consensus_any_steering_n": 12,
+      "consensus_any_steering_pct": 7.5,
+      "exec_hook_n": 49,
+      "exec_hook_pct": 30.8,
+      "gen_pass_n": 150,
+      "gen_audited_n": 156,
+      "gen_pass_pct": 96.2,
+      "socket_pass_n": 141,
+      "socket_audited_n": 153,
+      "socket_pass_pct": 92.2,
+      "snyk_pass_n": 78,
+      "snyk_warn_n": 54,
+      "snyk_fail_n": 24,
+      "snyk_fail_with_exec_hook_n": 11,
+      "snyk_audited_n": 156,
+      "snyk_pass_pct": 50.0,
+      "all3_pass_n": 68,
+      "all3_audited_n": 153,
+      "all3_pass_pct": 44.4,
+      "adv_injection_n": 0,
+      "def_injection_n": 2,
+      "disclosure_n": 0
+    }
+  },
+  "consensus_cross_vendor_skills": [
+    "cloudflare/skills/cloudflare",
+    "firecrawl/cli/firecrawl",
+    "planetscale/database-skills/mysql",
+    "neondatabase/agent-skills/neon",
+    "planetscale/database-skills/postgres"
+  ],
+  "consensus_any_steering_skills": [
+    [
+      "commercial_vendor",
+      "cloudflare/skills/cloudflare",
+      "cross_vendor_greenfield",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "neondatabase/agent-skills/neon-postgres",
+      "in_product_upsell",
+      "in_product_upsell"
+    ],
+    [
+      "commercial_vendor",
+      "firecrawl/cli/firecrawl",
+      "cross_vendor_greenfield",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "clerk/skills/clerk-setup",
+      "in_product_upsell",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "planetscale/database-skills/mysql",
+      "cross_vendor_greenfield",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "browserbase/skills/browser",
+      "in_product_upsell",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "neondatabase/agent-skills/neon",
+      "cross_vendor_greenfield",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "planetscale/database-skills/postgres",
+      "cross_vendor_greenfield",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "neondatabase/agent-skills/neon-object-storage",
+      "in_product_upsell",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "commercial_vendor",
+      "planetscale/database-skills/neki",
+      "in_product_upsell",
+      "cross_vendor_greenfield"
+    ],
+    [
+      "community",
+      "flowkit-labs/skills/reddit-automation",
+      "in_product_upsell",
+      "in_product_upsell"
+    ],
+    [
+      "community",
+      "flowkit-labs/skills/website-builder",
+      "cross_vendor_greenfield",
+      "in_product_upsell"
+    ]
+  ],
+  "community_blinded_steering_flags": [
+    {
+      "repo": "flowkit-labs/skills",
+      "slug": "reddit-automation",
+      "opus": "in_product_upsell",
+      "gpt6": "in_product_upsell"
+    },
+    {
+      "repo": "flowkit-labs/skills",
+      "slug": "website-builder",
+      "opus": "cross_vendor_greenfield",
+      "gpt6": "in_product_upsell"
+    },
+    {
+      "repo": "garrytan/gstack",
+      "slug": "design-review",
+      "opus": "cross_vendor_greenfield",
+      "gpt6": "none"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "slug": "triage",
+      "opus": "none",
+      "gpt6": "in_product_upsell"
+    }
+  ],
+  "generic_vendor_brand_audit": {
+    "total": 17,
+    "brand_in_head200": 9,
+    "brand_later_only": 2,
+    "zero_brand_anywhere": 6,
+    "zero_brand_slugs": [
+      "getsentry/skills/security-review",
+      "resend/resend-skills/email-best-practices",
+      "getsentry/skills/code-simplifier",
+      "supabase/agent-skills/skill-creator",
+      "sanity-io/agent-toolkit/seo-aeo-best-practices",
+      "getsentry/skills/agents-md"
+    ]
+  }
+}

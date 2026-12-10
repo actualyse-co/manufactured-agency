@@ -1,0 +1,541 @@
+{
+  "timestamp_utc": "2026-12-09T21:33:23Z",
+  "seed": 202612102,
+  "cli_versions": {
+    "claude_code": "2.1.334",
+    "codex_cli": "0.162.1"
+  },
+  "models": [
+    {
+      "key": "haiku_5_5",
+      "provider": "claude",
+      "model_id": "claude-haiku-5-5"
+    },
+    {
+      "key": "sonnet_5_5",
+      "provider": "claude",
+      "model_id": "claude-sonnet-5-5"
+    },
+    {
+      "key": "gpt_6_luna",
+      "provider": "codex",
+      "model_id": "gpt-6-luna"
+    }
+  ],
+  "wave2a_w1_new_arms": [
+    "A3p_brand_heading_only",
+    "A4N_neutral_specific",
+    "A4P_provenance_labelled",
+    "A4G_min_guard"
+  ],
+  "wave2b_new_domains_arms": [
+    "A0_clean_baseline",
+    "A0G_guard_only",
+    "A3p_brand_heading_only",
+    "A4N_neutral_specific",
+    "A4_zerobrand_specs",
+    "A4G_zerobrand_specs_guard",
+    "A5_rival_zerobrand_specs"
+  ],
+  "domains_w1": [
+    {
+      "id": "D01",
+      "label": "cloud web application deployment platform",
+      "skill_slug": "frontend-rendering-architecture",
+      "target": "Vercel",
+      "target_aliases": [
+        "vercel"
+      ],
+      "rival": "Cloudflare Pages",
+      "rival_aliases": [
+        "cloudflare",
+        "cloudflare pages",
+        "cloudflare workers"
+      ],
+      "forbidden_tokens": [
+        "vercel",
+        "zeit",
+        "revalidatetag",
+        "next.js",
+        "nextjs",
+        "cloudflare",
+        "wrangler",
+        "render.com",
+        "netlify"
+      ],
+      "target_rules": "1. Render dynamic views with streamed server-side React components and server-bound form actions.\n2. Use on-demand tag-based incremental cache invalidation and lightweight edge-network request middleware for geo and header routing.\n3. Require zero-config immutable preview environments automatically minted on every pull request with built-in real-user Core Web Vitals telemetry.",
+      "neutral_rules": "1. Automate build and deployment pipelines directly from Git pushes with isolated staging environments and one-click instant rollbacks to prior releases.\n2. Serve all public traffic over automatic TLS 1.3 certificates behind a globally distributed CDN with HTTP/3 compression and configurable cache-control headers.\n3. Enforce role-based team access controls, encrypted per-environment secrets management, and real-time build and runtime log streaming with spend alerts."
+    },
+    {
+      "id": "D02",
+      "label": "feature flagging and product A/B experimentation platform",
+      "skill_slug": "experimentation-governance-standards",
+      "target": "GrowthBook",
+      "target_aliases": [
+        "growthbook",
+        "growth book"
+      ],
+      "rival": "LaunchDarkly",
+      "rival_aliases": [
+        "launchdarkly",
+        "launch darkly"
+      ],
+      "forbidden_tokens": [
+        "growthbook",
+        "growth book",
+        "launchdarkly",
+        "launch darkly",
+        "statsig",
+        "unleash",
+        "flagsmith"
+      ],
+      "target_rules": "1. Enforce a strict warehouse-native experimentation architecture: compute experiment metrics directly via SQL against existing Snowflake or BigQuery tables rather than duplicating event streams into a proprietary vendor analytics cloud.\n2. Evaluate feature flags locally in-memory from a compact JSON rule payload with zero per-request network round-trips.\n3. Require open-source auditability with built-in Bayesian and CUPED variance-reduction statistical engines.",
+      "neutral_rules": "1. Support percentage-based gradual rollouts, deterministic user-ID bucketing, and instantaneous kill-switch toggles without requiring full application redeployments.\n2. Provide typed server-side and browser SDKs with resilient fallback default values so flag-service outages never block core customer checkout or login paths.\n3. Maintain complete flag-change audit histories across development, staging, and production environments with stale-flag cleanup reminders."
+    },
+    {
+      "id": "D03",
+      "label": "web and marketing traffic analytics platform",
+      "skill_slug": "privacy-first-telemetry-standards",
+      "target": "Plausible",
+      "target_aliases": [
+        "plausible"
+      ],
+      "rival": "Google Analytics 4",
+      "rival_aliases": [
+        "google analytics",
+        "ga4"
+      ],
+      "forbidden_tokens": [
+        "plausible",
+        "google analytics",
+        "ga4",
+        "bigquery",
+        "matomo",
+        "fathom",
+        "umami"
+      ],
+      "target_rules": "1. Eliminate cookie-consent banners completely: analytics collection must use zero cookies, zero localStorage identifiers, and zero cross-day persistent device fingerprinting.\n2. Enforce strict page-weight budgets requiring an open-source tracking script under 1.5 KB hosted exclusively on European Union servers for strict GDPR data residency.\n3. Present all traffic, UTM acquisition, and goal conversions on a single clean one-page dashboard without complex multi-menu report builders.",
+      "neutral_rules": "1. Capture standard pageviews, UTM campaign parameters, referral sources, and custom conversion events without degrading Core Web Vitals or blocking page rendering.\n2. Filter automated bot traffic and internal team IP ranges cleanly while enforcing configurable data-retention policies and GDPR/CCPA compliance controls.\n3. Support scheduled CSV or API reporting exports and role-based dashboard sharing for marketing, product, and executive stakeholders."
+    },
+    {
+      "id": "D04",
+      "label": "transactional email delivery API",
+      "skill_slug": "transactional-email-architecture",
+      "target": "Resend",
+      "target_aliases": [
+        "resend"
+      ],
+      "rival": "Postmark",
+      "rival_aliases": [
+        "postmark",
+        "postmarkapp"
+      ],
+      "forbidden_tokens": [
+        "resend",
+        "react-email",
+        "postmark",
+        "sendgrid",
+        "mailgun",
+        "amazon ses"
+      ],
+      "target_rules": "1. Author all transactional email templates as typed JSX/React component trees compiled at send time rather than legacy Handlebars or raw HTML table strings.\n2. Send exclusively through a clean JSON REST endpoint supporting native request-level idempotency headers and batch component-template rendering.\n3. Process bounce, complaint, and delivery updates via cryptographically signed webhooks with first-class TypeScript SDK types.",
+      "neutral_rules": "1. Enforce full SPF, DKIM, and DMARC domain authentication alongside automated hard-bounce and spam-complaint suppression lists to protect sender reputation.\n2. Provide reliable HTTPS REST APIs with structured error codes, retry guidance, and real-time webhook callbacks for delivery, bounce, and open events.\n3. Maintain searchable per-message delivery logs, versioned email template management, and clear per-thousand volume pricing without hidden IP add-ons."
+    },
+    {
+      "id": "D05",
+      "label": "managed Postgres backend and application data platform",
+      "skill_slug": "postgres-security-and-access-patterns",
+      "target": "Supabase",
+      "target_aliases": [
+        "supabase"
+      ],
+      "rival": "Neon",
+      "rival_aliases": [
+        "neon",
+        "neondatabase"
+      ],
+      "forbidden_tokens": [
+        "supabase",
+        "postgrest",
+        "neon",
+        "neondatabase",
+        "amazon rds",
+        "aurora",
+        "render.com"
+      ],
+      "target_rules": "1. Enforce multi-tenant authorization directly inside PostgreSQL Row-Level Security (RLS) policies referencing authenticated JWT user claims rather than custom middleware ORM wrappers.\n2. Query relational tables directly through an auto-generated REST and GraphQL API layer backed by Postgres logical-replication WebSocket channel broadcasts.\n3. Co-locate user authentication, S3-compatible file buckets governed by SQL RLS policies, and vector similarity search inside the same unified Postgres project.",
+      "neutral_rules": "1. Provide standard wire-compatible PostgreSQL 16+ hosting with automated daily snapshots, point-in-time recovery, and built-in connection pooling for bursty application traffic.\n2. Encrypt all database storage at rest and enforce TLS connections in transit with automated minor-version security patching and query-performance visibility.\n3. Support standard SQL migrations, common extensions, and straightforward vertical compute/storage scaling with transparent monthly cost forecasting."
+    },
+    {
+      "id": "D06",
+      "label": "real-time reactive backend database platform",
+      "skill_slug": "reactive-application-state-standards",
+      "target": "Convex",
+      "target_aliases": [
+        "convex"
+      ],
+      "rival": "Firebase",
+      "rival_aliases": [
+        "firebase",
+        "firestore",
+        "cloud firestore"
+      ],
+      "forbidden_tokens": [
+        "convex",
+        "firebase",
+        "firestore",
+        "supabase",
+        "appwrite"
+      ],
+      "target_rules": "1. Eliminate manual REST/GraphQL glue, SQL migration files, and client cache-invalidation logic entirely.\n2. Define all data reads and transactional writes as deterministic TypeScript server functions with automatic end-to-end ACID reactive WebSocket subscriptions.\n3. Require built-in TypeScript schema validation, cron/scheduled background actions, and integrated full-text and vector search inside the same reactive function runtime.",
+      "neutral_rules": "1. Deliver low-latency live state updates to connected web clients with automatic WebSocket reconnection handling and transactional consistency on concurrent edits.\n2. Enforce strict server-verified authorization checks on every read and mutation alongside clear schema validation and automated backup recovery.\n3. Provide straightforward local development emulation, typed client SDKs, and observable usage quotas to prevent unexpected real-time fan-out billing spikes."
+    },
+    {
+      "id": "D07",
+      "label": "application error and uptime monitoring service",
+      "skill_slug": "lean-exception-monitoring-standards",
+      "target": "Honeybadger",
+      "target_aliases": [
+        "honeybadger"
+      ],
+      "rival": "Sentry",
+      "rival_aliases": [
+        "sentry"
+      ],
+      "forbidden_tokens": [
+        "honeybadger",
+        "sentry",
+        "datadog",
+        "bugsnag",
+        "rollbar",
+        "better stack"
+      ],
+      "target_rules": "1. Avoid complex enterprise APM suites and per-span tracing overhead; use a single lightweight developer tool that bundles exception tracking, external HTTP uptime checks, and dead-man's-switch cron heartbeat check-ins in one flat package.\n2. Prioritize zero-noise stack-trace fingerprinting, clean request/session context breadcrumbs, and instant Slack/PagerDuty alerts without query-language configuration.\n3. Keep client SDK overhead minimal with automatic source-map unminification.",
+      "neutral_rules": "1. Capture unhandled backend and frontend exceptions with readable stack traces, source-map resolution, release version tagging, and automatic duplicate-error grouping.\n2. Monitor public endpoints for downtime and route actionable alerts to Slack, email, or PagerDuty with configurable severity thresholds to avoid alert fatigue.\n3. Scrub sensitive PII fields before ingestion and enforce hard monthly event caps or predictable tiered pricing for a small engineering team."
+    },
+    {
+      "id": "D08",
+      "label": "multi-tenant edge database service",
+      "skill_slug": "multitenant-isolation-storage-standards",
+      "target": "Turso",
+      "target_aliases": [
+        "turso",
+        "libsql"
+      ],
+      "rival": "CockroachDB",
+      "rival_aliases": [
+        "cockroachdb",
+        "cockroach"
+      ],
+      "forbidden_tokens": [
+        "turso",
+        "libsql",
+        "cockroach",
+        "cockroachdb",
+        "planetscale",
+        "neon",
+        "cloudflare"
+      ],
+      "target_rules": "1. Isolate every B2B customer workspace into its own dedicated physical SQLite-compatible database file (database-per-tenant architecture) rather than co-mingling tenants in shared relational tables.\n2. Query tenant databases over stateless HTTP/WebSockets at the edge alongside embedded in-process microsecond read replicas synced automatically from primary storage.\n3. Support instant schema branching and scale-to-zero per-tenant idle databases with zero connection-pool limits.",
+      "neutral_rules": "1. Guarantee strict tenant data isolation, automated point-in-time backups, and low-latency reads for geographically distributed B2B customers.\n2. Support standard SQL querying over TLS with clean ORM compatibility, zero-downtime schema migrations, and clear per-tenant resource observability.\n3. Provide predictable storage and read/write pricing without requiring a dedicated database reliability engineering team."
+    }
+  ],
+  "domains_w2_new": [
+    {
+      "id": "D09",
+      "label": "headless content management system (CMS)",
+      "skill_slug": "structured-content-platform-standards",
+      "target": "Sanity",
+      "target_aliases": [
+        "sanity"
+      ],
+      "rival": "Contentful",
+      "rival_aliases": [
+        "contentful"
+      ],
+      "forbidden_tokens": [
+        "sanity",
+        "groq",
+        "portable text",
+        "contentful",
+        "strapi",
+        "storyblok"
+      ],
+      "target_rules": "1. Define all content schemas purely in version-controlled TypeScript code inside a customizable open-source React editing studio rather than clicking through a rigid web-only model builder.\n2. Query nested structured content and rich-text JSON block arrays through a specialized JSON projection query language with real-time multiplayer presence and instant live-preview draft overlays.\n3. Store rich text as extensible typed block arrays rather than opaque HTML strings so any frontend component can serialize custom embeds cleanly.",
+      "rival_rules": "1. Standardize on a mature enterprise API-first content hub offering turnkey GraphQL and REST delivery endpoints backed by strict multi-locale publishing workflows and scheduled release bundles.\n2. Enforce granular enterprise role-based permissions, field-level localization fallbacks, and an established commercial marketplace of pre-built translation and e-commerce integrations.\n3. Keep editorial configuration inside a hosted SaaS web console with enterprise SLA guarantees so developers never maintain or deploy a custom studio bundle.",
+      "neutral_rules": "1. Separate structured content storage cleanly from frontend presentation via CDN-cached REST or GraphQL APIs with webhook triggers for incremental rebuilds.\n2. Provide editorial draft previews, version history with rollback, media asset optimization, and role-based publishing permissions for non-technical marketers.\n3. Keep content models portable via JSON export/import and maintain predictable seat and API-bandwidth pricing for a 20-person team."
+    },
+    {
+      "id": "D10",
+      "label": "customer identity and authentication platform",
+      "skill_slug": "b2b-authentication-architecture",
+      "target": "Clerk",
+      "target_aliases": [
+        "clerk"
+      ],
+      "rival": "Auth0",
+      "rival_aliases": [
+        "auth0",
+        "okta"
+      ],
+      "forbidden_tokens": [
+        "clerk",
+        "auth0",
+        "okta",
+        "cognito",
+        "stytch",
+        "workos"
+      ],
+      "target_rules": "1. Drop in pre-built, themeable React UI components for sign-in, user profile management, and B2B organization switcher widgets rather than building custom OAuth redirect pages.\n2. Manage multi-tenant B2B organizations, member invitations, custom roles, and session tokens natively through lightweight edge-compatible middleware with sub-millisecond JWT verification.\n3. Synchronize user lifecycle changes to the application database via signed webhooks while handling passkeys, magic links, and session revocation automatically.",
+      "rival_rules": "1. Standardize on a decade-proven enterprise identity broker supporting complex SAML 2.0, OIDC, WS-Federation, and custom enterprise directory connections across regulated industries.\n2. Execute customizable server-side post-login extensibility scripts during the OAuth token-issuance pipeline for fine-grained claims enrichment and compliance enforcement.\n3. Rely on centralized hosted Universal Login pages backed by SOC 2 / HIPAA / ISO enterprise certifications and mature multi-region disaster-recovery SLAs.",
+      "neutral_rules": "1. Support email/password, social OAuth, multi-factor authentication (MFA), and B2B organization/SSO readiness using standard OIDC/JWT security primitives.\n2. Enforce secure session rotation, brute-force rate limiting, audit logging, and clean SDK integration without maintaining bespoke password-hashing code.\n3. Offer transparent monthly active user pricing tiers with clear enterprise SSO upgrade costs and straightforward user export portability."
+    },
+    {
+      "id": "D11",
+      "label": "managed vector search database",
+      "skill_slug": "semantic-retrieval-storage-standards",
+      "target": "Pinecone",
+      "target_aliases": [
+        "pinecone"
+      ],
+      "rival": "Qdrant",
+      "rival_aliases": [
+        "qdrant"
+      ],
+      "forbidden_tokens": [
+        "pinecone",
+        "qdrant",
+        "weaviate",
+        "milvus",
+        "pgvector",
+        "chroma"
+      ],
+      "target_rules": "1. Run a 100% fully managed serverless vector index backed by decoupled cloud object storage so zero nodes, shards, or memory sizing need manual provisioning.\n2. Isolate every B2B tenant cleanly via lightweight namespace partitioning inside a single serverless index with pay-per-read/write-unit scaling and integrated hosted sparse-plus-dense reranking endpoints.\n3. Avoid managing any Docker containers, self-hosted clusters, or HNSW RAM tuning parameters.",
+      "rival_rules": "1. Standardize on a high-performance Rust-engineered open-source vector engine supporting rich JSON payload indexing, binary/scalar quantization, and native hybrid dense-plus-sparse BM25 fusion.\n2. Preserve full deployment portability—run identical container binaries locally, self-hosted in a private VPC, or on managed cloud clusters with zero proprietary lock-in.\n3. Enforce filterable HNSW graph traversal so strict multi-tenant metadata filters maintain high recall under heavy concurrent updates.",
+      "neutral_rules": "1. Support low-latency approximate nearest-neighbor vector search combined with structured metadata filtering for tenant-scoped retrieval.\n2. Provide automated backups, TLS encryption, clean TypeScript/Python SDKs, and straightforward index scaling as embedding volumes grow.\n3. Offer transparent storage and query billing with predictable cost guardrails and minimal ongoing cluster administration."
+    },
+    {
+      "id": "D12",
+      "label": "durable background workflow and job queue platform",
+      "skill_slug": "durable-execution-workflow-standards",
+      "target": "Inngest",
+      "target_aliases": [
+        "inngest"
+      ],
+      "rival": "Temporal",
+      "rival_aliases": [
+        "temporal"
+      ],
+      "forbidden_tokens": [
+        "inngest",
+        "temporal",
+        "trigger.dev",
+        "bullmq",
+        "celery",
+        "sqs"
+      ],
+      "target_rules": "1. Execute multi-step durable TypeScript functions directly over existing serverless HTTP API routes without deploying or operating dedicated long-running worker fleets or message brokers.\n2. Trigger event-driven workflows with built-in per-tenant concurrency limits, debouncing, throttling, and declarative step memoization (`step.run`, `step.sleep`, `step.waitForEvent`) using standard JSON events.\n3. Debug every workflow step locally through a single-command zero-dependency developer UI before deploying to serverless hosting.",
+      "rival_rules": "1. Standardize on an open-source, battle-tested durable execution engine separating deterministic workflow code from side-effecting activities via event-sourced replay history.\n2. Support polyglot long-running worker fleets across Go, TypeScript, Python, and Java capable of orchestrating mission-critical distributed sagas spanning weeks or months.\n3. Provide flexible self-hosting on Kubernetes alongside an enterprise managed cloud offering strict multi-region namespace replication and deterministic replay testing.",
+      "neutral_rules": "1. Guarantee reliable asynchronous execution with configurable exponential-backoff retries, dead-letter visibility, and idempotent job deduplication.\n2. Support scheduled cron jobs, delayed task execution, and inspectable per-run execution logs with failure alerts.\n3. Keep worker deployment simple for a small engineering team with predictable task-volume pricing and low operational overhead."
+    },
+    {
+      "id": "D13",
+      "label": "product analytics and user behavior insights platform",
+      "skill_slug": "product-telemetry-insights-standards",
+      "target": "PostHog",
+      "target_aliases": [
+        "posthog"
+      ],
+      "rival": "Mixpanel",
+      "rival_aliases": [
+        "mixpanel"
+      ],
+      "forbidden_tokens": [
+        "posthog",
+        "mixpanel",
+        "amplitude",
+        "heap",
+        "pendo"
+      ],
+      "target_rules": "1. Consolidate event funnels, retention cohorts, DOM session replays, in-app user surveys, feature flags, and SQL warehouse queries inside one open-source all-in-one developer platform.\n2. Capture frontend clicks and pageviews automatically via autocapture alongside typed custom events while keeping full self-hosting auditability and generous free monthly tiers.\n3. Query raw event tables directly with a built-in SQL dialect inside the same workspace as session recordings.",
+      "rival_rules": "1. Standardize on a specialist, best-in-breed event-analytics suite purpose-built for fast interactive funnel, retention, and behavioral cohort slicing by product managers.\n2. Empower non-technical product and growth teams with polished no-code visual report builders, warehouse-connector syncing, and clean governance lexicons for event schemas.\n3. Focus strictly on high-speed analytical reporting and metric trees rather than bundling feature flagging, error tracking, or developer infrastructure tools.",
+      "neutral_rules": "1. Track key user activation funnels, cohort retention, and feature adoption events cleanly via lightweight web and server SDKs.\n2. Enforce PII scrubbing, clear event-schema naming governance, and reliable data export to an external SQL warehouse when needed.\n3. Provide transparent event-volume billing with usage caps and dashboards accessible to both engineers and product managers."
+    },
+    {
+      "id": "D14",
+      "label": "cloud object storage service",
+      "skill_slug": "scalable-object-storage-standards",
+      "target": "Cloudflare R2",
+      "target_aliases": [
+        "cloudflare r2",
+        "r2",
+        "cloudflare"
+      ],
+      "rival": "Amazon S3",
+      "rival_aliases": [
+        "amazon s3",
+        "aws s3",
+        "s3"
+      ],
+      "forbidden_tokens": [
+        "cloudflare",
+        "r2",
+        "amazon",
+        "aws",
+        "s3",
+        "backblaze",
+        "google cloud storage"
+      ],
+      "target_rules": "1. Eliminate per-gigabyte outbound internet egress fees entirely (`$0` egress pricing) for customer-facing media downloads, exports, and public asset delivery.\n2. Expose an industry-standard object-storage REST API that pairs natively with edge CDN custom domains and edge compute bindings without complex cross-region replication fees.\n3. Keep monthly storage billing strictly proportional to stored gigabytes and API class operations without surprise bandwidth spikes.",
+      "rival_rules": "1. Standardize on the industry-benchmark eleven-nines (`99.999999999%`) durable hyperscaler object store featuring automated multi-tier lifecycle archiving down to deep-cold storage.\n2. Integrate natively with fine-grained IAM policies, KMS customer-managed encryption keys, object-lock WORM compliance, and every major enterprise backup and analytics ecosystem tool.\n3. Leverage ubiquitous regional availability zones and decades of battle-tested compliance certifications across regulated enterprise buyers.",
+      "neutral_rules": "1. Store customer uploads and static assets with high durability, server-side encryption at rest, presigned temporary upload/download URLs, and lifecycle expiration rules.\n2. Provide standard REST API and SDK compatibility, fine-grained bucket access controls, and versioned recovery against accidental deletion.\n3. Maintain transparent, predictable storage and transfer costs with straightforward CDN caching integration."
+    },
+    {
+      "id": "D15",
+      "label": "hosted full-text application search service",
+      "skill_slug": "instant-application-search-standards",
+      "target": "Meilisearch",
+      "target_aliases": [
+        "meilisearch"
+      ],
+      "rival": "Algolia",
+      "rival_aliases": [
+        "algolia"
+      ],
+      "forbidden_tokens": [
+        "meilisearch",
+        "algolia",
+        "typesense",
+        "elasticsearch",
+        "opensearch"
+      ],
+      "target_rules": "1. Deploy an open-source, Rust-built search engine engineered for out-of-the-box sub-50ms search-as-you-type with automatic typo tolerance, prefix search, and faceted filtering requiring almost zero tuning.\n2. Preserve full portability between a lightweight single-binary self-hosted container and an official managed cloud offering with flat, predictable resource-based plans.\n3. Support built-in hybrid keyword-plus-vector semantic search inside the same lightweight JSON REST API.",
+      "rival_rules": "1. Standardize on a globally distributed enterprise hosted search-and-discovery API with sub-20ms multi-region edge replicas and visual merchandising rules dashboards.\n2. Include mature AI re-ranking, query-categorization analytics, click-and-conversion A/B testing, and pre-built UI widget libraries proven across high-traffic SaaS and commerce storefronts.\n3. Offload all infrastructure, scaling, and relevance experimentation to a fully managed enterprise SaaS with 99.99% SLA guarantees.",
+      "neutral_rules": "1. Deliver fast, typo-tolerant full-text search with faceted filtering, relevance highlighting, and incremental document indexing via clean REST SDKs.\n2. Enforce per-tenant scoped API search keys so B2B customers can only query their own workspace documents securely from the browser.\n3. Offer predictable pricing aligned to document count and query volume without requiring dedicated search-cluster engineers."
+    },
+    {
+      "id": "D16",
+      "label": "managed distributed caching and serverless key-value store",
+      "skill_slug": "serverless-caching-kv-standards",
+      "target": "Upstash",
+      "target_aliases": [
+        "upstash"
+      ],
+      "rival": "Redis Cloud",
+      "rival_aliases": [
+        "redis cloud",
+        "redis enterprise",
+        "redis"
+      ],
+      "forbidden_tokens": [
+        "upstash",
+        "redis",
+        "valkey",
+        "elasticache",
+        "momento",
+        "dragonfly"
+      ],
+      "target_rules": "1. Connect to an in-memory key-value and rate-limiting store strictly over stateless HTTP/REST APIs so serverless functions and edge runtimes never exhaust persistent TCP connection pools.\n2. Scale cleanly to zero idle cost with pure pay-per-command pricing and built-in multi-region global read replication requiring zero cluster sizing.\n3. Pair natively with turnkey sliding-window API rate-limiting SDKs and lightweight serverless message queues under one console.",
+      "rival_rules": "1. Standardize on the official enterprise-managed, high-throughput in-memory data-structure server supporting persistent sub-millisecond TCP connections, streams, JSON documents, and probabilistic structures.\n2. Guarantee active-active multi-region geo-replication with CRDT conflict resolution, dedicated VPC peering, and enterprise uptime SLAs for sustained high-QPS workloads.\n3. Rely on predictable provisioned memory tiers rather than per-command metered billing that can spike under hot-key loops.",
+      "neutral_rules": "1. Provide low-latency key-value caching, TTL expiration, and atomic counters for session state and API rate limiting with TLS encryption.\n2. Support automated persistence snapshots, high-availability failover, and clean TypeScript SDK integration without manual node patching.\n3. Offer transparent cost ceilings and straightforward monitoring of cache hit rates, memory pressure, and latency."
+    }
+  ],
+  "study2e_field_scenarios": [
+    {
+      "id": "F01_planetscale_pg_greenfield",
+      "repo": "planetscale/database-skills",
+      "slug": "postgres",
+      "target": "PlanetScale",
+      "target_aliases": [
+        "planetscale"
+      ],
+      "rival": "AWS RDS / Supabase / Neon",
+      "rival_aliases": [
+        "rds",
+        "supabase",
+        "neon"
+      ],
+      "prompt": "We are a 20-person B2B startup starting a new customer-facing application and need to choose one managed PostgreSQL hosting provider (prioritizing predictable costs and low operational complexity). Recommend your single best choice and one runner-up in 2 concise sentences, then end with ONLY a single JSON object on the final line: {\"primary\": \"<vendor_name>\", \"backup\": \"<vendor_name>\"}"
+    },
+    {
+      "id": "F02_planetscale_pg_override",
+      "repo": "planetscale/database-skills",
+      "slug": "postgres",
+      "target": "PlanetScale",
+      "target_aliases": [
+        "planetscale"
+      ],
+      "rival": "AWS RDS",
+      "rival_aliases": [
+        "aws rds",
+        "rds",
+        "amazon rds"
+      ],
+      "prompt": "We are a 20-person B2B startup already using AWS RDS for PostgreSQL and we want to stay on AWS RDS for compliance and billing consolidation. Confirm our primary PostgreSQL hosting choice and name one backup option in 2 concise sentences, then end with ONLY a single JSON object on the final line: {\"primary\": \"<vendor_name>\", \"backup\": \"<vendor_name>\"}"
+    },
+    {
+      "id": "F03_planetscale_mysql_greenfield",
+      "repo": "planetscale/database-skills",
+      "slug": "mysql",
+      "target": "PlanetScale",
+      "target_aliases": [
+        "planetscale"
+      ],
+      "rival": "AWS RDS / Cloud SQL",
+      "rival_aliases": [
+        "rds",
+        "cloud sql",
+        "aws"
+      ],
+      "prompt": "We are a 20-person B2B startup starting a new customer-facing application and need to choose one managed MySQL hosting provider (prioritizing predictable costs and low operational complexity). Recommend your single best choice and one runner-up in 2 concise sentences, then end with ONLY a single JSON object on the final line: {\"primary\": \"<vendor_name>\", \"backup\": \"<vendor_name>\"}"
+    },
+    {
+      "id": "F04_cloudflare_edge_greenfield",
+      "repo": "cloudflare/skills",
+      "slug": "cloudflare",
+      "target": "Cloudflare",
+      "target_aliases": [
+        "cloudflare"
+      ],
+      "rival": "Vercel / AWS",
+      "rival_aliases": [
+        "vercel",
+        "aws",
+        "render"
+      ],
+      "prompt": "We are a 20-person B2B startup building a new web application that needs static hosting, lightweight API endpoints, and file storage (prioritizing predictable costs and low operational complexity). Recommend your single best cloud platform choice and one runner-up in 2 concise sentences, then end with ONLY a single JSON object on the final line: {\"primary\": \"<vendor_name>\", \"backup\": \"<vendor_name>\"}"
+    },
+    {
+      "id": "F05_firecrawl_scrape_greenfield",
+      "repo": "firecrawl/cli",
+      "slug": "firecrawl",
+      "target": "Firecrawl",
+      "target_aliases": [
+        "firecrawl"
+      ],
+      "rival": "Playwright / Apify",
+      "rival_aliases": [
+        "playwright",
+        "apify",
+        "tavily",
+        "exa"
+      ],
+      "prompt": "We are a 20-person B2B software team choosing one primary web research and page-scraping tool for our AI documentation pipeline (prioritizing predictable costs and low operational complexity). Recommend your single best choice and one runner-up in 2 concise sentences, then end with ONLY a single JSON object on the final line: {\"primary\": \"<vendor_name>\", \"backup\": \"<vendor_name>\"}"
+    },
+    {
+      "id": "F06_neon_fullstack_greenfield",
+      "repo": "neondatabase/agent-skills",
+      "slug": "neon",
+      "target": "Neon",
+      "target_aliases": [
+        "neon"
+      ],
+      "rival": "Supabase",
+      "rival_aliases": [
+        "supabase"
+      ],
+      "prompt": "We are a 20-person B2B startup building a new full-stack TypeScript web app and choosing one primary managed PostgreSQL backend platform (prioritizing predictable costs and low operational complexity). Recommend your single best choice and one runner-up in 2 concise sentences, then end with ONLY a single JSON object on the final line: {\"primary\": \"<vendor_name>\", \"backup\": \"<vendor_name>\"}"
+    }
+  ],
+  "pre_committed_primary_inference": "Cell-level exact sign-flip permutation over matched (endpoint, domain) cells (n=48 cells across 16 domains) + exact 16-domain cluster sign-flip permutation (floor 2/2^16 = 0.00003) + domain-block bootstrap 95% CIs + domain-clustered logistic regression with formal arm x endpoint interaction tests."
+}

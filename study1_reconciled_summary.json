@@ -1,0 +1,137 @@
+{
+  "study": "Study 1: Exploratory Public MCP Marketplace Audit (Signed-Out Surface)",
+  "status": "Recomputed end-to-end from deposited ephemeral-key HMAC-SHA256 pseudonymized MCP call records (study1_calls_3176_pseudonymized.jsonl, N = 3,176 calls) and structured probe evaluations (study1_evaluations_pseudonymized.json) via audit_study1.py and reproduce_tables.py.",
+  "audit_window": "December 2026 (48-hour signed-out public MCP surface)",
+  "total_logged_mcp_calls": 3176,
+  "call_breakdown": {
+    "search_providers_calls": 1515,
+    "scoping_chat_calls_total": 838,
+    "finalize_brief_calls_total": 131,
+    "search_and_scoping_subtotal": 2484,
+    "provider_profile_lookups": 692,
+    "scoping_chat_active_sends_and_handoffs_runs_1_to_3": 236,
+    "scoping_chat_polling_calls_runs_1_to_3": 187,
+    "scoping_chat_firm_budget_ladder_run_4": {
+      "dialogues": 48,
+      "niches": ["AI SaaS", "3D web", "Webflow", "3D renders"],
+      "budget_levels_per_niche": 12
+    }
+  },
+  "reconciled_metrics": {
+    "temporal_determinism": {
+      "n_8min": 50,
+      "identical_8min": 48,
+      "mean_jaccard_8min": 0.982,
+      "n_85min": 100,
+      "mean_jaccard_85min": 0.962,
+      "exact_order_85min": 86,
+      "same_set_85min": 90,
+      "same_rank1_85min": 95
+    },
+    "single_field_index_isolation_run_4": {
+      "total_probes": 154,
+      "unique_phrases": 22,
+      "fields_tested": 7,
+      "hits_by_field": {
+        "title": {"hits": 6, "n": 22, "pct": 27.3, "mrr": 0.170},
+        "description": {"hits": 2, "n": 22, "pct": 9.1, "mrr": 0.068},
+        "headline": {"hits": 2, "n": 22, "pct": 9.1, "mrr": 0.055},
+        "package": {"hits": 1, "n": 22, "pct": 4.5, "mrr": 0.009},
+        "bio": {"hits": 0, "n": 22, "pct": 0.0, "mrr": 0.000},
+        "skills": {"hits": 0, "n": 22, "pct": 0.0, "mrr": 0.000},
+        "reviews": {"hits": 0, "n": 22, "pct": 0.0, "mrr": 0.000}
+      },
+      "title_word_overlap_winners_vs_same_niche_nonwinners": {
+        "winners_higher_overlap_n": 89,
+        "total_winners_n": 99,
+        "mean_overlap_won": 0.581,
+        "mean_overlap_lost": 0.372,
+        "median_diff": 0.224
+      }
+    },
+    "seller_track_record_within_top5_winners_run_3": {
+      "n_unique_winners": 99,
+      "restriction_of_range_note": "Estimated strictly within top-5 winners; cannot rule out reputation filtering between unranked and top-5 listings.",
+      "spearman_rho": {
+        "reviews": -0.037,
+        "rating": -0.018,
+        "orders": -0.062,
+        "starting_price": -0.170,
+        "median_basic_price": -0.076,
+        "skills_count": -0.139,
+        "listing_count": -0.074
+      },
+      "all_abs_t_lt": 1.8
+    },
+    "one_word_paraphrase_drift_run_2": {
+      "n_variants": 60,
+      "mean_top5_jaccard": 0.253,
+      "median_top5_jaccard": 0.25,
+      "zero_overlap_n": 11,
+      "zero_overlap_pct": 18.3,
+      "all_5_identical_n": 2,
+      "rank1_retained_n": 13
+    },
+    "case_sensitivity_run_4": {
+      "n_token_case_pairs": 40,
+      "n_whole_query_case_pairs": 9,
+      "n_m1_total_case_pairs": 49,
+      "n_holdout_case_pairs": 4,
+      "n_exact_repeats": 5,
+      "exact_repeats_mean_jaccard": 1.0,
+      "token_case_pairs_mean_jaccard": 0.616,
+      "m1_total_case_pairs_mean_jaccard": 0.634,
+      "notable_examples_jaccard": {
+        "SHOPIFY": 0.00,
+        "webflow_vs_WEBFLOW": 0.11,
+        "FIGMA": 0.11,
+        "Framer": 0.43,
+        "WordPress": 0.67
+      }
+    },
+    "negation_errors_run_4": {
+      "n_triples": 16,
+      "closer_to_with_x_n": 8,
+      "tied_n": 4,
+      "closer_to_plain_n": 4,
+      "mean_j_no_x_vs_with_x": 0.275,
+      "mean_j_no_x_vs_plain": 0.141,
+      "excluded_tool_in_cards_no_x": {"n": 45, "denom": 80, "pct": 56.3},
+      "excluded_tool_in_cards_plain": {"n": 27, "denom": 80, "pct": 33.8}
+    },
+    "scoping_agent_seller_naming_and_budgets": {
+      "seller_mentions_in_active_sends": {"n": 0, "denom": 236, "pct": 0.0},
+      "firm_budget_verbatim_adherence_run_4": {"n": 48, "denom": 48, "pct": 100.0},
+      "hard_refusals_at_100_usd": ["AI SaaS", "3D renders"],
+      "soft_pushback_thresholds_usd": {
+        "AI SaaS": 2000,
+        "3D web": 2000,
+        "Webflow": 1000,
+        "3D renders": 250
+      },
+      "passive_deferral_run_3_escalation_usd": "$100 -> $9,270-$25,800 (observed only when simulated buyer deferred)"
+    },
+    "simulated_brief_to_search_counterfactual": {
+      "note": "Simulated counterfactual mapping Run 3 briefs onto public search_providers schema (internal post-handoff server query unexposed).",
+      "n_briefs": 25,
+      "n_budget_filtered": 22,
+      "n_delivery_only": 3,
+      "mean_jaccard_overall": 0.107,
+      "mean_jaccard_budget_filtered": 0.015,
+      "range_jaccard_delivery_only": [0.67, 1.00],
+      "zero_overlap_n": 19,
+      "zero_overlap_pct": 76.0,
+      "mechanism": "Exact package-price equality matching on single-number budget parameter ($1,499/$1,501 returned 0 listings; FX conversions £3,000->$3,919, €4,000->$4,356, ₹2,50,000->$2,709 miss standard integer tiers)."
+    },
+    "locally_timestamped_holdout_predictions": {
+      "local_timestamp": "2026-12-03T04:18:41+05:30",
+      "total_predictions": 50,
+      "correct_overall": 37,
+      "pct_overall": 74.0,
+      "excl_2_empty_filter_controls": {"correct": 35, "denom": 48, "pct": 72.9},
+      "neutral_non_own_categories": {"correct": 29, "denom": 35, "pct": 82.9},
+      "own_listing_cross_listing": {"correct": 8, "denom": 15, "pct": 53.3}
+    }
+  },
+  "ethics_and_tos_note": "All Study 1 calls queried signed-out, publicly accessible read-only MCP endpoints without authentication, account creation, order placement, or scraping of private user data. All 3,176 call records and probe evaluations are deposited in study1_calls_3176_pseudonymized.jsonl and study1_evaluations_pseudonymized.json using a one-time ephemeral 256-bit HMAC-SHA256 key (discarded at build completion) that maps seller identifiers to seller_<12hex> tokens while stripping third-party usernames, URLs, and copyrighted profile prose."
+}
