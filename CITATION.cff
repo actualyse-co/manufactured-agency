@@ -8,9 +8,9 @@ authors:
     affiliation: "Independent Researcher; Actualyse Co. Ltd., London, United Kingdom"
     website: "https://galavbhushan.com/"
     orcid: "https://orcid.org/0009-0009-9350-4972"
-date-released: "2026-12-10"
-version: "1.0.0"
-doi: "10.5281/zenodo.25071153"
+date-released: "2026-12-13"
+version: "1.0.1"
+doi: "10.5281/zenodo.25138241"
 url: "https://galavbhushan.com/papers/manufactured-agency/"
 repository-code: "https://github.com/actualyse-co/manufactured-agency"
 keywords:
@@ -34,7 +34,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0009-9350-4972"
   year: 2026
   month: 12
-  doi: "10.5281/zenodo.25071153"
+  doi: "10.5281/zenodo.25138241"
   url: "https://galavbhushan.com/papers/manufactured-agency/"
   institution:
     name: "Independent Working Paper"

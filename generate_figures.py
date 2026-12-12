@@ -94,9 +94,9 @@ def make_fig1(s2a: dict):
                 fontsize=7.6,
             )
 
-    # Annotate disguised commercial org inside community stratum (3.1% = 2/64, flowkit-labs -> doany.ai)
+    # Annotate vendor-published repo coded in community stratum (3.1% = 2/64, flowkit-labs/skills, publisher doany.ai)
     ax.annotate(
-        "Includes disguised commercial\nrepo (flowkit-labs → doany.ai)",
+        "Includes doany.ai-published\nrepo (flowkit-labs/skills)",
         xy=(2 + 0.5 * w, 12.5),
         xytext=(1.55, 44.0),
         fontsize=7.6,

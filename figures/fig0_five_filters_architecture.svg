@@ -4,7 +4,7 @@
 <text x="48" y="46" font-size="23" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Diagram 1. Context Supply-Chain Subsidies &amp; Intent Laundering in AI Agents</text>
 <text x="48" y="72" font-size="14.5" fill="#4a5361" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">How vendor-authored operational artifacts traverse agent distribution channels and collapse comparison markets into single executable defaults.</text>
 <rect x="48" y="92" width="1104" height="236" rx="10" fill="#eff6ff" stroke="#1f4e79" stroke-width="1.8"/>
-<text x="68" y="118" font-size="12.5" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PRIMARY EMPIRICAL MECHANISM (FILTER 3 · GANDY INFORMATION SUBSIDY → AGENT CONTEXT SUPPLY CHAIN)</text>
+<text x="68" y="118" font-size="12.5" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PROPOSED MECHANISM (FILTER 3 · GANDY INFORMATION SUBSIDY → AGENT CONTEXT SUPPLY CHAIN)</text>
 <rect x="68" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#1f4e79" stroke-width="1.6"/>
 <text x="80" y="156" font-size="10.2" font-weight="700" fill="#1f4e79" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1 · SUBSIDY AUTHORING</text>
 <text x="80" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Vendor / Registry</text>
@@ -18,12 +18,11 @@
 <path d="M275,216 L284,222 L275,228 Z" fill="#1f4e79"/>
 <rect x="285" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
 <text x="297" y="156" font-size="10.2" font-weight="700" fill="#0284c7" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2 · PROPAGATION</text>
-<text x="297" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Silent Distribution</text>
+<text x="297" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Distribution Paths</text>
 <text x="297" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Spreads via team</text>
 <text x="297" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">skills-lock.json commits,</text>
-<text x="297" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">transitive bundles,</text>
-<text x="297" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">generic slugs (58.8%), or</text>
-<text x="297" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">disguised orgs (doany.ai).</text>
+<text x="297" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">transitive bundles, or</text>
+<text x="297" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">generic slugs (58.8%).</text>
 <line x1="484" y1="222" x2="497" y2="222" stroke="#1f4e79" stroke-width="2.2"/>
 <path d="M492,216 L501,222 L492,228 Z" fill="#1f4e79"/>
 <rect x="502" y="134" width="196" height="176" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
@@ -31,8 +30,8 @@
 <text x="514" y="178" font-size="14.5" font-weight="700" fill="#1c1f25" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Privileged Stream</text>
 <text x="514" y="198" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Loaded into the same</text>
 <text x="514" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">reasoning window as user</text>
-<text x="514" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">prompts; malware scanners</text>
-<text x="514" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">pass 96.8% of vendor</text>
+<text x="514" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">prompts; Gen Agent Trust Hub</text>
+<text x="514" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">passes 96.8% of vendor</text>
 <text x="514" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">manifests.</text>
 <line x1="701" y1="222" x2="714" y2="222" stroke="#1f4e79" stroke-width="2.2"/>
 <path d="M709,216 L718,222 L709,228 Z" fill="#1f4e79"/>
@@ -54,7 +53,7 @@
 <text x="948" y="213.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">vendor pick (92.7% vs</text>
 <text x="948" y="229.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">54.5% neutral) &amp; edits</text>
 <text x="948" y="244.5" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">package.json on disk</text>
-<text x="948" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">(95.8% cued &amp; uncued).</text>
+<text x="948" y="260.0" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">(95.8% vs 54.2% no skill).</text>
 <rect x="48" y="346" width="1104" height="304" rx="10" fill="#fafbfc" stroke="#d6d9de" stroke-width="1.5"/>
 <text x="68" y="372" font-size="12.5" font-weight="700" fill="#3a404a" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">HERMAN &amp; CHOMSKY FIVE-FILTER SENSITIZING FRAMEWORK: CALIBRATED EVIDENTIARY SCOPE IN THIS PAPER</text>
 <rect x="68" y="388" width="1064" height="44" rx="6" fill="#ffffff" stroke="#4a5361" stroke-width="1.2"/>
@@ -82,5 +81,5 @@
 <rect x="336" y="598" width="194" height="24" rx="4" fill="#ffffff" stroke="#4a5361" stroke-width="1"/>
 <text x="433" y="614" font-size="10.3" font-weight="700" fill="#4a5361" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SYNTHESIS (§2.5)</text>
 <text x="544" y="615" font-size="11.2" fill="#3a404a" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Vendor defaults normalized as 'engineering best practice' alongside post-training agreeableness.</text>
-<text x="1152" y="674" font-size="11" fill="#4a5361" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Bhushan (2026) · Manufactured Agency · DOI: 10.5281/zenodo.25071153</text>
+<text x="1152" y="674" font-size="11" fill="#4a5361" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Bhushan (2026) · Manufactured Agency · DOI: 10.5281/zenodo.25138241</text>
 </svg>

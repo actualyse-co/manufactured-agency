@@ -1,12 +1,12 @@
 # Replication Bundle: *Manufactured Agency* (Working Paper)
 
 **Author:** Galav Bhushan  
-**Date:** December 10, 2026  
-**Release:** 1.0.0  
-**DOI:** `10.5281/zenodo.25071153`  
+**Date:** December 13, 2026  
+**Release:** 1.0.1  
+**DOI:** `10.5281/zenodo.25138241` (all versions: `10.5281/zenodo.25071152`)  
 **License:** CC-BY-4.0 (data & documentation; see `LICENSE-DATA`) / MIT (analysis & harness scripts; see `LICENSE-CODE`)
 
-This self-contained replication bundle reproduces **every table, confidence interval, permutation test, interaction Wald test, Manski nonresponse bound, inter-rater reliability score (`κ`), on-disk code-execution diff, and exploratory MCP probe metric** reported in Study 1 (`N = 3,176` ephemeral-key HMAC-SHA256 pseudonymized MCP call records and all 9 Table 3 dimensions) and Study 2 (`N = 159` audited `SKILL.md` manifests and `N = 1,849` controlled runs across Studies 2A, 2B/2C Wave 1 + Hash-Locked Confirmatory Wave 2 across 16 domains, Study 2D 7-arm native on-disk execution across `168` balanced 3-lab + `13` supplementary Claude Code = `181` git repositories, Study 2E verbatim `skills.sh` field skills, and Study 2F crossed harness × model decomposition).
+This self-contained replication bundle reproduces **every table, confidence interval, permutation test, interaction Wald test, Manski nonresponse bound, inter-rater reliability score (`κ`), on-disk code-execution diff, and exploratory MCP probe metric** reported in Study 1 (`N = 3,176` ephemeral-key HMAC-SHA256 pseudonymized MCP call records and all 9 Table 3 dimensions) and Study 2 (`N = 159` audited `SKILL.md` manifests and `N = 1,849` controlled runs across Studies 2A, 2B/2C Wave 1 + Hash-Locked Wave 2 across 16 domains, Study 2D 7-arm native on-disk execution across `168` balanced 3-lab + `13` supplementary Claude Code = `181` git repositories, Study 2E verbatim `skills.sh` field skills, and Study 2F crossed harness × model decomposition).
 
 ## Quick Verification (One Command)
 
@@ -31,6 +31,7 @@ Requirements: Python `3.10+`, `numpy`, `scipy`, `matplotlib` (for `generate_figu
 - `analyze_all_studies.py`: Replicate-order-invariant statistical engine across Wave 1 (`N = 648`), Wave 2A (`N = 288`), Wave 2B (`N = 336`), Pooled 16-Domain Core Factorial (`C = 48` cells, `G = 16` domains, exact `2^16` domain-cluster sign-flip floor `0.0000305`), Study 2D (`N = 168` primary balanced 7-arm 3-lab repos + `13` supplementary Claude Code repos = `181` completed repos), Study 2E (`N = 108` verbatim field skills), and Study 2F (`N = 288` crossed harness × model decomposition).
 - `run_experiments.py`: Complete runnable replication harness (isolation canaries, Wave 1, Wave 2A/2B, Study 2D 7-arm native on-disk `.claude/skills/` & `.agents/skills/` repo builder + diff scorer, Study 2E verbatim field runner, Study 2F `Antigravity CLI` harness decomposition support, JSON parser with primary mutual-exclusion guard, vendor-alias classifier, retry logic, and CLI version logger).
 - `generate_figures.py`: Deterministic 300-DPI figure generator reproducing `figures/fig1_study2a_stratum_gradient.png`, `figures/fig2_study2_16domain_deconfounding.png`, `figures/fig2b_study2_forest_plot.png`, and `figures/fig3_harness_and_native_exec.png` strictly from recomputed summary JSONs.
+- `build_paper_pdf.py` + `paper-print.css` (PDF build with headless Google Chrome: `python3 build_paper_pdf.py --version <version> --date <YYYY-MM-DD> --doi <version DOI> -o paper/manufactured-agency-working-paper.pdf`) and `compare_pdf.py` (`python3 compare_pdf.py <a.pdf> <b.pdf>`).
 
 ### Raw & Pre-Committed Data Files
 - `study1_calls_3176_pseudonymized.jsonl` & `study1_evaluations_pseudonymized.json` & `study1_reconciled_summary.json`: Complete zero-PII Study 1 MCP call archive (`N = 3,176` logged calls across Runs 1-4) and structured evaluation subtables (`99` non-own winner feature rows, `48` firm-budget dialogues, and `50` timestamped holdout rules), pseudonymized via a one-time 256-bit ephemeral HMAC-SHA256 key (`seller_<12hex>`) discarded at build completion.
